@@ -1,0 +1,5 @@
+interface:
+  display_name: "選んで深掘り"
+  short_description: "AI の問いに選択肢で答えながら、アイデアを探る・情報を整理する・考えを掘り下げる。終わりを告げるとまとめを出す"
+policy:
+  allow_implicit_invocation: false
